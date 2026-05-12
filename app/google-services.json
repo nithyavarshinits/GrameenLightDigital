@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30768523772",
+    "project_id": "grameenlightdigital",
+    "storage_bucket": "grameenlightdigital.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30768523772:android:63206700e24e733e67ea79",
+        "android_client_info": {
+          "package_name": "com.nithya.grameenlightdigital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5kJfQGQCtjxhCDgvRWJuFg5SO8UyqGjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

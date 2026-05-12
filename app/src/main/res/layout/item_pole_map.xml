@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="100dp"
+    android:layout_height="100dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp"
+    android:layout_margin="8dp">
+
+    <View
+        android:id="@+id/viewIndicator"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/circle_shape"/>
+
+    <TextView
+        android:id="@+id/tvPoleId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="10sp"
+        android:layout_marginTop="4dp"
+        android:textAlignment="center"/>
+
+</LinearLayout>
